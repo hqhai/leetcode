@@ -1,0 +1,38 @@
+YÊU CẦU BÀI TẬP:
+
+Cho một luồng dữ liệu đầu vào gồm các số nguyên không âm a1, a2, ..., an, hãy tóm tắt các số đã thấy cho đến nay dưới dạng danh sách các khoảng rời rạc.
+
+Triển khai lớp SummaryRanges:
+
+SummaryRanges() Khởi tạo đối tượng với luồng rỗng.
+void addNum(int value) Thêm số nguyên value vào luồng.
+int[][] getIntervals() Trả về tóm tắt các số nguyên trong luồng hiện tại dưới dạng danh sách các khoảng rời rạc [starti, endi]. Kết quả nên được sắp xếp theo starti.
+
+Ví dụ 1:
+
+Input:
+["SummaryRanges", "addNum", "getIntervals", "addNum", "getIntervals", "addNum", "getIntervals", "addNum", "getIntervals", "addNum", "getIntervals"]
+[[], [1], [], [3], [], [7], [], [2], [], [6], []]
+
+Output:
+[null, null, [[1, 1]], null, [[1, 1], [3, 3]], null, [[1, 1], [3, 3], [7, 7]], null, [[1, 3], [7, 7]], null, [[1, 3], [6, 7]]]
+
+Giải thích:
+SummaryRanges summaryRanges = new SummaryRanges();
+summaryRanges.addNum(1);      // arr = [1]
+summaryRanges.getIntervals(); // return [[1, 1]]
+summaryRanges.addNum(3);      // arr = [1, 3]
+summaryRanges.getIntervals(); // return [[1, 1], [3, 3]]
+summaryRanges.addNum(7);      // arr = [1, 3, 7]
+summaryRanges.getIntervals(); // return [[1, 1], [3, 3], [7, 7]]
+summaryRanges.addNum(2);      // arr = [1, 2, 3, 7]
+summaryRanges.getIntervals(); // return [[1, 3], [7, 7]]
+summaryRanges.addNum(6);      // arr = [1, 2, 3, 6, 7]
+summaryRanges.getIntervals(); // return [[1, 3], [6, 7]]
+
+Ràng buộc:
+0 <= value <= 10^4
+Tối đa 3 * 10^4 lệnh gọi sẽ được thực hiện đến addNum và getIntervals.
+Tối đa 10^2 lệnh gọi sẽ được thực hiện đến getIntervals.
+
+Câu hỏi bổ sung: Sẽ ra sao nếu có nhiều thao tác hợp nhất và số lượng khoảng rời rạc nhỏ so với kích thước của luồng dữ liệu?

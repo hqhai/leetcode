@@ -1,0 +1,50 @@
+YÊU CẦU BÀI TẬP:
+
+Bạn là một phần của văn phòng tuyển sinh đại học và cần theo dõi điểm thi cao thứ k từ các ứng viên theo thời gian thực.
+Điều này giúp xác định điểm cutoff cho các buổi phỏng vấn và tuyển sinh một cách linh hoạt khi các ứng viên mới nộp điểm.
+
+Nhiệm vụ của bạn là triển khai một lớp học, với một số nguyên k cho trước, duy trì một luồng điểm thi và liên tục trả về điểm thi cao thứ k sau khi một điểm mới được nộp.
+Cụ thể hơn, chúng ta đang tìm kiếm điểm cao thứ k trong danh sách đã sắp xếp của tất cả các điểm.
+
+Triển khai lớp KthLargest:
+
+KthLargest(int k, int[] nums) Khởi tạo đối tượng với số nguyên k và luồng điểm thi nums.
+int add(int val) Thêm điểm thi val mới vào luồng và trả về phần tử đại diện cho phần tử lớn thứ k trong nhóm điểm thi cho đến nay.
+
+Ví dụ 1:
+
+Input:
+["KthLargest", "add", "add", "add", "add", "add"]
+[[3, [4, 5, 8, 2]], [3], [5], [10], [9], [4]]
+
+Output: [null, 4, 5, 5, 8, 8]
+
+Giải thích:
+KthLargest kthLargest = new KthLargest(3, [4, 5, 8, 2]);
+kthLargest.add(3); // return 4
+kthLargest.add(5); // return 5
+kthLargest.add(10); // return 5
+kthLargest.add(9); // return 8
+kthLargest.add(4); // return 8
+
+Ví dụ 2:
+
+Input:
+["KthLargest", "add", "add", "add", "add"]
+[[4, [7, 7, 7, 7, 8, 3]], [2], [10], [9], [9]]
+
+Output: [null, 7, 7, 7, 8]
+
+Giải thích:
+KthLargest kthLargest = new KthLargest(4, [7, 7, 7, 7, 8, 3]);
+kthLargest.add(2); // return 7
+kthLargest.add(10); // return 7
+kthLargest.add(9); // return 7
+kthLargest.add(9); // return 8
+
+Ràng buộc:
+0 <= nums.length <= 10^4
+1 <= k <= nums.length + 1
+-10^4 <= nums[i] <= 10^4
+-10^4 <= val <= 10^4
+Tối đa 10^4 lệnh gọi sẽ được thực hiện đến add.

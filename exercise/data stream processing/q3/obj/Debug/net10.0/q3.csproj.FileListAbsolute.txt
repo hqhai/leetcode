@@ -1,0 +1,14 @@
+D:\leetcode\exercise\data stream processing\q3\obj\Debug\net10.0\q3.GeneratedMSBuildEditorConfig.editorconfig
+D:\leetcode\exercise\data stream processing\q3\obj\Debug\net10.0\q3.AssemblyInfoInputs.cache
+D:\leetcode\exercise\data stream processing\q3\obj\Debug\net10.0\q3.AssemblyInfo.cs
+D:\leetcode\exercise\data stream processing\q3\obj\Debug\net10.0\q3.csproj.CoreCompileInputs.cache
+D:\leetcode\exercise\data stream processing\q3\bin\Debug\net10.0\q3.exe
+D:\leetcode\exercise\data stream processing\q3\bin\Debug\net10.0\q3.deps.json
+D:\leetcode\exercise\data stream processing\q3\bin\Debug\net10.0\q3.runtimeconfig.json
+D:\leetcode\exercise\data stream processing\q3\bin\Debug\net10.0\q3.dll
+D:\leetcode\exercise\data stream processing\q3\bin\Debug\net10.0\q3.pdb
+D:\leetcode\exercise\data stream processing\q3\obj\Debug\net10.0\q3.dll
+D:\leetcode\exercise\data stream processing\q3\obj\Debug\net10.0\refint\q3.dll
+D:\leetcode\exercise\data stream processing\q3\obj\Debug\net10.0\q3.pdb
+D:\leetcode\exercise\data stream processing\q3\obj\Debug\net10.0\q3.genruntimeconfig.cache
+D:\leetcode\exercise\data stream processing\q3\obj\Debug\net10.0\ref\q3.dll

@@ -1,0 +1,42 @@
+YÊU CẦU BÀI TẬP:
+
+Thiết kế một thuật toán chấp nhận một luồng ký tự và kiểm tra xem hậu tố của các ký tự này có phải là một chuỗi trong mảng chuỗi words đã cho hay không.
+
+Ví dụ: nếu words = ["abc", "xyz"] và luồng thêm bốn ký tự (một lần một) 'a', 'x', 'y', và 'z',
+thuật toán của bạn nên phát hiện rằng hậu tố "xyz" của các ký tự "axyz" khớp với "xyz" trong words.
+
+Triển khai lớp StreamChecker:
+
+StreamChecker(String[] words) Khởi tạo đối tượng với mảng chuỗi words.
+boolean query(char letter) Chấp nhận một ký tự mới từ luồng và trả về true nếu bất kỳ hậu tố không rỗng nào từ luồng tạo thành một từ có trong words.
+
+Ví dụ 1:
+
+Input:
+["StreamChecker", "query", "query", "query", "query", "query", "query", "query", "query", "query", "query", "query", "query"]
+[[["cd", "f", "kl"]], ["a"], ["b"], ["c"], ["d"], ["e"], ["f"], ["g"], ["h"], ["i"], ["j"], ["k"], ["l"]]
+
+Output:
+[null, false, false, false, true, false, true, false, false, false, false, false, true]
+
+Giải thích:
+StreamChecker streamChecker = new StreamChecker(["cd", "f", "kl"]);
+streamChecker.query("a"); // return False
+streamChecker.query("b"); // return False
+streamChecker.query("c"); // return False
+streamChecker.query("d"); // return True, vì 'cd' có trong danh sách từ
+streamChecker.query("e"); // return False
+streamChecker.query("f"); // return True, vì 'f' có trong danh sách từ
+streamChecker.query("g"); // return False
+streamChecker.query("h"); // return False
+streamChecker.query("i"); // return False
+streamChecker.query("j"); // return False
+streamChecker.query("k"); // return False
+streamChecker.query("l"); // return True, vì 'kl' có trong danh sách từ
+
+Ràng buộc:
+1 <= words.length <= 2000
+1 <= words[i].length <= 200
+words[i] chỉ chứa các chữ cái tiếng Anh viết thường.
+letter là một chữ cái tiếng Anh viết thường.
+Tối đa 4 * 10^4 lệnh gọi sẽ được thực hiện đến query.
